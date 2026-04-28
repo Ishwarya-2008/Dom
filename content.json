@@ -1,0 +1,430 @@
+{
+    "headers": [
+        "Client",
+        "Product",
+        "Date",
+        "Amount",
+        "Commission",
+        "Status"
+    ],
+    "rows": [
+        {
+            "Client": [
+                {
+                    "value": "Jordan Design Co",
+                    "style": [
+                        {
+                            "font-size": "32px"
+                        },
+                        {
+                            "color": "yellow"
+                        },
+                        {
+                            "background-color": "#FFDAD6"
+                        }
+                    ]
+                }
+            ],
+            "Product": [
+                {
+                    "value": "Enterprise License",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "red"
+                        }
+                    ]
+                }
+            ],
+            "Date": [
+                {
+                    "value": "Oct 24, 2023",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Amount": [
+                {
+                    "value": "$12,450.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Commission": [
+                {
+                    "value": "+$2,490.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Status": [
+                {
+                    "value": "Completed",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Client": [
+                {
+                    "value": "Solar Media Group",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        },
+                        {
+                            "background-color": "#BED2FE"
+                        }
+                    ]
+                }
+            ],
+            "Product": [
+                {
+                    "value": "Premium API Access",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Date": [
+                {
+                    "value": "Oct 24, 2023",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Amount": [
+                {
+                    "value": "$8,200.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Commission": [
+                {
+                    "value": "+$1,640.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Status": [
+                {
+                    "value": "Processing",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        },
+                        {
+                            "background-color": "#BED2FE"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Client": [
+                {
+                    "value": "Lunar Tech",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Product": [
+                {
+                    "value": "Standard License",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Date": [
+                {
+                    "value": "Oct 23, 2023",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Amount": [
+                {
+                    "value": "$2,100.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Commission": [
+                {
+                    "value": "+$420.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Status": [
+                {
+                    "value": "Completed",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "green"
+                        },
+                        {
+                            "background-color": " #ECFDF5"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Client": [
+                {
+                    "value": "Vani urad Kineis",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Product": [
+                {
+                    "value": "Consulting Services",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Date": [
+                {
+                    "value": "Oct 23, 2023",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Amount": [
+                {
+                    "value": "$5,000.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Commission": [
+                {
+                    "value": "$0.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Status": [
+                {
+                    "value": "Cancelled",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "red"
+                        },
+                        {
+                            "background-color": " #FFDAD6"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Client": [
+                {
+                    "value": "Blue Archeive Ltd",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Product": [
+                {
+                    "value": "Security Suite Pro",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Date": [
+                {
+                    "value": "Oct 22, 2023",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Amount": [
+                {
+                    "value": "$15,700.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Commission": [
+                {
+                    "value": "+$3,140.00",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "black"
+                        }
+                    ]
+                }
+            ],
+            "Status": [
+                {
+                    "value": "Completed",
+                    "style": [
+                        {
+                            "font-size": "16px"
+                        },
+                        {
+                            "color": "green"
+                        },
+                        {
+                            "background-color": "#D1FAE5"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
